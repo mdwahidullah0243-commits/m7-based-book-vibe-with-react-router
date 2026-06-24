@@ -5,6 +5,7 @@ import PagesToRead from "../pages/pages-to-read/PagesToRead";
 import BookDetails from "../pages/book-details/BookDetails";
 import ListedBooks from "../pages/listed-books/ListedBooks";
 import Resources from "../pages/resources/Resources";
+import ErrorPage from "../pages/ErrorPage/ErrorPage";
 
 export const router = createBrowserRouter([
     {
@@ -22,6 +23,7 @@ export const router = createBrowserRouter([
                 }
             },
             {path: '/resources', Component: Resources}
-        ]
+        ],
+        errorElement: <ErrorPage />
     }
 ])
